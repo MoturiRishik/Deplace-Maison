@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <style>
+
+        div{
+            height: 620px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        fieldset{
+            height: 300px;
+            width: 400px;
+            background-color:#fcf9ee
+        }
+        #password{
+            margin-right: 15px;
+        }
+        
+    </style>
+  </head>
+  <body>
+    <a href="Home.html"><button>BACK</button></a>
+    <div id="login">
+      <fieldset>
+        <form>
+          <br />
+          <h2>Login Form</h2>
+          <br />
+          <label for="">Username </label>
+          <input type="email" name="E-Mail" placeholder="Enter Your Email" autofocus="on"/><br /><br />
+          <label for="">Password </label>
+          <input type="password" name="Password" placeholder="Enter Your Password" required /><br /><br />
+          <a href="forgetpassword.html" id="password">forget password?</a>
+          
+          <input type="submit" value="Login" id="button" /><br /><br />
+          Create an account ?  <a href="Signup.html">Sign Up</a><br><br>
+        </form>
+      </fieldset>
+    </div>
+  </body>
+</html>
